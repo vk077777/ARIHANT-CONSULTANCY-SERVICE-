@@ -1,0 +1,6 @@
+{
+  "name": "ARIHANT CONSULTANCY SERVICES — Organizational EPF & Labour Compliance Portal",
+  "description": "Enterprise EPF & Labour Compliance Portal featuring client onboarding, case management, statutory compliance calendar, document repository, and AI compliance advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
