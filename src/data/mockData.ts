@@ -69,36 +69,12 @@ export const CONSULTATION_PACKAGES: ConsultationPackage[] = [
 export const BRANCH_LOCATIONS: BranchLocation[] = [
   {
     city: 'Mumbai (HQ)',
-    title: 'Headquarters & Central Corporate Office',
-    address: 'Suite 502, Nariman Bhavan, 227 Nariman Point, Mumbai, Maharashtra 400021',
-    phone: '+91 22 2845 9900',
-    email: 'mumbai@arihantcompliance.com',
-    headConsultant: 'Adv. Arihant Jain (Managing Partner)',
+    title: 'Headquarters & Central Office',
+    address: '13, Arihant Shopping Centre, 1st Floor, Opp. Railway Station, Mulund West, Mumbai, Maharashtra 400080',
+    phone: '9867302873 / 8169320461',
+    email: 'vipinkhona@gmail.com',
+    headConsultant: 'Vipin Khona (Consultant & Practitioner)',
     isHQ: true
-  },
-  {
-    city: 'Delhi NCR',
-    title: 'Northern Region Liaison Office',
-    address: '4th Floor, Statesman House, Barakhamba Road, Connaught Place, New Delhi 110001',
-    phone: '+91 11 4152 8820',
-    email: 'delhi@arihantcompliance.com',
-    headConsultant: 'Shri S. K. Verma (Retd. Additional Central PF Commissioner)'
-  },
-  {
-    city: 'Bengaluru',
-    title: 'Tech & IT Services Branch',
-    address: '8th Floor, UB City, Vittal Mallya Road, Bengaluru, Karnataka 560001',
-    phone: '+91 80 6718 3340',
-    email: 'blru@arihantcompliance.com',
-    headConsultant: 'Priya Malhotra (Senior Compliance Auditor)'
-  },
-  {
-    city: 'Pune',
-    title: 'Manufacturing Hub Office',
-    address: 'Level 3, ICC Trade Tower, Senapati Bapat Road, Pune, Maharashtra 411016',
-    phone: '+91 20 6603 1120',
-    email: 'pune@arihantcompliance.com',
-    headConsultant: 'Rajesh Kulkarni (Labour Law Consultant)'
   }
 ];
 

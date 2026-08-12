@@ -72,7 +72,7 @@ export const Header: React.FC<HeaderProps> = ({
           </span>
         </div>
         <div className="flex items-center gap-4 text-[11px]">
-          <span className="text-slate-400 hidden sm:inline">Emergency Notice Hotline: <strong className="text-white">+91 22 2845 9900</strong></span>
+          <span className="text-slate-400 hidden sm:inline">Emergency Hotline: <strong className="text-white">9867302873 / 8169320461</strong></span>
           <button
             onClick={onOpenAiAssistant}
             className="flex items-center gap-1.5 text-blue-400 hover:text-blue-300 font-bold uppercase tracking-wider text-[10px]"
@@ -93,7 +93,7 @@ export const Header: React.FC<HeaderProps> = ({
             src="/logo.jpg"
             alt="Arihant Consultancy Services Logo"
             referrerPolicy="no-referrer"
-            className="h-10 w-auto object-contain rounded-lg shadow-sm border border-slate-100 bg-white p-0.5 group-hover:scale-105 transition-transform"
+            className="h-14 md:h-16 w-auto object-contain rounded-xl shadow-sm border border-slate-100 bg-white p-1 group-hover:scale-105 transition-transform"
           />
           <div className="flex flex-col">
             <span className="text-[#1E293B] font-extrabold text-lg leading-none tracking-tight group-hover:text-blue-600 transition-colors">

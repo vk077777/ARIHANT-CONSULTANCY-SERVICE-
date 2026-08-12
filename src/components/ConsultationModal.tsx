@@ -50,7 +50,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
               src="/logo.jpg"
               alt="Arihant Consultancy Services Logo"
               referrerPolicy="no-referrer"
-              className="h-10 w-auto object-contain rounded-xl shadow-md border border-slate-700 bg-white p-0.5"
+              className="h-14 md:h-16 w-auto object-contain rounded-xl shadow-md border border-slate-700 bg-white p-1"
             />
             <div>
               <h3 className="font-extrabold text-lg text-white">Request Expert Consultation</h3>

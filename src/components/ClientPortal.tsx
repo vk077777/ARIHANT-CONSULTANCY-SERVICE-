@@ -202,7 +202,7 @@ export const ClientPortal: React.FC<ClientPortalProps> = ({
             src="/logo.jpg"
             alt="Arihant Consultancy Services Logo"
             referrerPolicy="no-referrer"
-            className="h-14 w-auto object-contain rounded-2xl shadow-lg border border-slate-700 bg-white p-1 shrink-0"
+            className="h-20 md:h-24 w-auto object-contain rounded-2xl shadow-xl border border-slate-700 bg-white p-1.5 shrink-0"
           />
           <div className="space-y-1">
             <div className="flex items-center gap-2">

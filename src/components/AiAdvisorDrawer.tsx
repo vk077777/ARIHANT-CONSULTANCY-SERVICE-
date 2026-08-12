@@ -91,7 +91,7 @@ export const AiAdvisorDrawer: React.FC<AiAdvisorDrawerProps> = ({
               src="/logo.jpg"
               alt="Arihant Consultancy Services Logo"
               referrerPolicy="no-referrer"
-              className="h-10 w-auto object-contain rounded-xl shadow-md border border-slate-700 bg-white p-0.5"
+              className="h-14 md:h-16 w-auto object-contain rounded-xl shadow-md border border-slate-700 bg-white p-1"
             />
             <div>
               <div className="flex items-center gap-2">

@@ -62,7 +62,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab, onOpenConsultationM
                 src="/logo.jpg"
                 alt="Arihant Consultancy Services Logo"
                 referrerPolicy="no-referrer"
-                className="h-11 w-auto object-contain rounded-lg shadow-md border border-slate-700 bg-white p-1"
+                className="h-16 md:h-20 w-auto object-contain rounded-xl shadow-md border border-slate-700 bg-white p-1"
               />
               <div className="flex flex-col">
                 <span className="text-white font-extrabold text-lg leading-none tracking-tight">
@@ -83,7 +83,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab, onOpenConsultationM
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-blue-400" />
-                <span>1,200+ Corporate Establishments</span>
+                <span>200+ Corporate Clients</span>
               </div>
               <div className="flex items-center gap-2">
                 <Lock className="w-4 h-4 text-emerald-400" />
